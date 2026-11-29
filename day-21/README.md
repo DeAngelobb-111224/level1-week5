@@ -13,13 +13,13 @@ Complete this task for Assignment 1. Keep this folder inside the same public Wee
 
 ## My evidence
 
-- Fictional activity: TODO
-- Command I ran from the repository root: TODO
-- First observed output: TODO
-- Changed observed output: TODO
-- What saving does: TODO
-- What a local commit records: TODO
-- Why I push after committing: TODO
-- How I checked that GitHub has my final version: TODO
+- Fictional activity: Underwater workshop
+- Command I ran from the repository root: node day-21/hello.js
+- First observed output: Hello to the underwater workshop
+- Changed observed output: Hello to the underwater workshop - session 2
+- What saving does: Saving allows for the changes, codes or commands that I added to replace the previous version.
+- What a local commit records: A local commit is saves my checkpoint of my changes on git.
+- Why I push after committing: Pushing will allow for my work to be stored remotely.
+- How I checked that GitHub has my final version: When I open my Github repository I refresh the page and click on day-21/hello.js and day-21/README.md to verify the changes.
 
 Replace all TODOs with truthful observations. Submit only the repository root URL to the two Moodle assignments when all required work is ready; this folder is not a separate upload.
