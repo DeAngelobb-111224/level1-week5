@@ -1,5 +1,43 @@
 /* TODO: Add your page's spacing, readable text, and responsive layout. */
 /* Check the result around 320px and 1280px wide. */
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 16px;
+  background-color: #eef6f9;
+  color: #1b2a34;
+}
+
+header,
+main,
+footer {
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+}
+
+header {
+  background-color: #0f4c5c;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border-left: 4px solid #0f4c5c;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+footer {
+  font-size: 0.9rem;
+  color: #4a5568;
+  text-align: center;
 }
