@@ -1,14 +1,13 @@
-
 # TODO: Name your fictional workshop or event
 
 This folder is Assignment 2, worth 5 points. Complete it independently using Week 5's taught concepts. It shares a repository with the three daily exercises, but it is a different page with its own content, code, tests, and explanation. Do not replace the daily exercises with this page.
 
 ## My plan
 
-- Fictional event and intended visitor: TODO
-- User story: As someone considering TODO, I want to switch between TODO and TODO so I can TODO.
-- Exact initial summary message: TODO
-- Exact preparation-details message: TODO
+- Fictional event and intended visitor: Designed for cooks who want to learn how to press fresh corn tortillas and roast authentic salsa.
+- User story: As someone considering the Street Taco & Salsa Workshop, I want to switch between the workshop summary and preparation details so I can check the date and kitchen location as well as dress code and what to bring.
+- Exact initial summary message: Summary: Friday, November 6 from 6:00 PM to 8:30 PM at DeAngelo Teaching Kitchen.
+- Exact preparation-details message: Preparation Details: Wear closed-toe shoes, Hair cover or net, and bring reusable containers to take leftover salas home.
 
 ## Build checklist
 
@@ -28,17 +27,17 @@ Keep the feature small. Forms, visitor input, arrays, external services, saved r
 
 On a local computer, reveal `index.html` from VS Code in File Explorer/Finder and open it in a browser. Save source changes in VS Code and reload the browser. In Codespaces, use the approved forwarded preview and open `/mini-project/`.
 
-TODO: Record the route you used and, if applicable, the command you used to start the preview. Include enough detail to reproduce the result, without private preview links or credentials.
+Opened mini-project/index.htmlfrom File Explorer directly in Microsoft Edge. Testedbutton clicks, keyboard Tab/Enter/Space controls, browser Console logs, and responsive widthsat 320px and 1280px using DevTools.
 
 ## My explanation
 
-- What my HTML provides: TODO
-- What my CSS provides: TODO
-- What my JavaScript provides: TODO
-- My button ID, paragraph ID, Boolean variable, and function name: TODO
-- One activation, traced from the event through the state change and return value to the visible message: TODO
-- One specific decision or problem, and how I checked it: TODO
-- Any unfinished work or assistance to acknowledge: TODO
+- What my HTML provides: Semantic header, main, and footer structure, an h1 workshop title, two h2 informational sections, a <button></button>control, and a live-region paragraph (aria-live="polite") displaying the initial summary.
+- What my CSS provides: Clean typography, box-sizing: border-box, a centered max-width: 720px layout that prevents horizontal scrolling down to 320px, and a high-contrast :focus-visableoutline on the button.
+- What my JavaScript provides: DOM queries with document.querySelector, Boolean state tracking, a pure named function using if/else to pick the active string, and a click event listener that updates the paragraph's textContent.
+- My button ID, paragraph ID, Boolean variable, and function name: Button ID is workshop-toggle-btn, paragraph ID is workshop-message, Boolean variable isDetailsSelected, and function name is getWorkshopMessage.
+- One activation, traced from the event through the state change and return value to the visible message: Clicking #workshop-toggle-btn fires the click listener, which flips isDetailsSelected from false to true, passes true into getWorkshopMessage(isDetailsSelected) to enter the if (detailsSelected) branch, returns "Preparation Details: Wear closed-toe shoes, hair cover or net, and bring reusable containers to take leftover salsa home.", and assigns that string to workshopMessage.textContent.
+- One specific decision or problem, and how I checked it: I used :focus-visible with a 3px blue outline and a 3px offset so keyword users get a clear focus ring without leaving an outline after mouse clicks, and verified it by pressing Tab in Microsoft Edge.
+- Any unfinished work or assistance to acknowledge: No unfinised work.
 
 ## Final check
 

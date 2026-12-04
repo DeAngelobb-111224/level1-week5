@@ -1,5 +1,48 @@
-/* TODO: Create your event page's readable, responsive style. */
-/* Keep keyboard focus visible and test around 320px and 1280px wide. */
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 1rem;
+  color: #1f2421;
+  background-color: #fbf8f3;
+}
+header,
+main,
+footer {
+  max-width: 720px;
+  margin: 0 auto 1.5rem auto;
+}
+section {
+  background-color: #ffffff;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e2d9c8;
+  border-radius: 6px;
+}
+button {
+  font-size: 1rem;
+  padding: 0.65rem 1.1rem;
+  background-color: #b83b2b;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #962e21;
+}
+button:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+#workshop-message {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background-color: #fdf2ee;
+  border-left: 4px solid #b83b2b;
 }
